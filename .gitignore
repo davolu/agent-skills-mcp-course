@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+reports/
+pr.diff
+.env
